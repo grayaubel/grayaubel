@@ -1,6 +1,5 @@
 - 👋 Hi, I’m @grayaubel
-- 👀 I’m interested in Cybersecurity
-- 🌱 I’m currently learning Cybersecurity & Data Science
+- 🌱 I’m currently Computer Engineering and Digital technology
 - ⚡ Fun fact: I love MATH
 
 <!---
